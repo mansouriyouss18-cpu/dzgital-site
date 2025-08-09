@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DZGITAL — Your business, our priority</title>
+  <meta name="description" content="DZGITAL : Agence digitale — sites web, branding, social ads et automatisation. Your business, our priority.">
+  <meta name="author" content="DZGITAL">
+  <meta property="og:title" content="DZGITAL — Your business, our priority">
+  <meta property="og:description" content="Agence digitale : sites web, branding, social ads et automatisation.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0f2b'/><path d='M20 30h38a12 12 0 0 1 0 24H36' stroke='%234883ff' stroke-width='8' fill='none' stroke-linecap='round'/><path d='M36 54h12' stroke='%23ff4f9a' stroke-width='8' stroke-linecap='round'/><circle cx='70' cy='50' r='6' fill='%23ff4f9a'/></svg>">
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "DZGITAL",
+    "url": "https://example.com",
+    "slogan": "Your business, our priority",
+    "logo": "https://example.com/logo.png",
+    "sameAs": [
+      "https://www.instagram.com/dzgital",
+      "https://www.linkedin.com/company/dzgital"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "DZ"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "email": "hello@dzgital.com"
+    }
+  }
+  </script>
+
+  <style>
+    :root{
+      --night: #0a0f2b; /* bleu nuit */
+      --grad-start:#4883ff; /* bleu */
+      --grad-end:#ff4f9a; /* magenta */
+      --text-muted: #98a2b3;
+    }
+    body{background: var(--night); color: #f5f7ff;}
+    .bg-gradient-brand{background-image: linear-gradient(135deg,var(--grad-start),var(--grad-end));}
+    .text-gradient-brand{background: linear-gradient(135deg,var(--grad-start),var(--grad-end));-webkit-background-clip:text;background-clip:text;color:transparent;}
+    .btn-brand{--bs-btn-color:#fff; --bs-btn-bg: transparent; --bs-btn-border-color: rgba(255,255,255,.25); --bs-btn-hover-bg: rgba(255,255,255,.08); --bs-btn-hover-border-color: rgba(255,255,255,.5); backdrop-filter: blur(6px)}
+    .card{background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08)}
+    header.hero{position: relative; overflow: clip;}
+    .glow{position:absolute; inset:-20%; background: radial-gradient(60% 60% at 70% 30%, rgba(72,131,255,.30), transparent 60%), radial-gradient(45% 45% at 30% 70%, rgba(255,79,154,.25), transparent 60%); filter: blur(40px); z-index:0;}
+    .shape-grid{position:absolute; inset:0; background-image: linear-gradient(transparent 0 98%, rgba(255,255,255,.06) 98% 100%), linear-gradient(90deg, transparent 0 98%, rgba(255,255,255,.06) 98% 100%); background-size: 40px 40px; opacity:.4;}
+    .nav-link{color:#dbe3ff}
+    .nav-link:hover{color:#fff}
+    .shadow-soft{box-shadow: 0 10px 30px rgba(0,0,0,.25)}
+    .badge-soft{background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15);}
+    .section-pad{padding: 80px 0}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent)}
+    .logo-mark{display:inline-grid; place-items:center; width:48px; height:48px; border-radius:12px; background:#0f1536; border:1px solid rgba(255,255,255,.12)}
+    .logo-mark svg{width:28px; height:28px}
+    .footer-link{color:#b9c2ff}
+    .footer-link:hover{color:#fff}
+    .whatsapp-fab{position: fixed; right: 16px; bottom: 16px; z-index: 1050}
+    .nav-scrolled{backdrop-filter: blur(10px); background: rgba(10,15,43,.65) !important; border-bottom:1px solid rgba(255,255,255,.08)}
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="Accueil DZGITAL">
+        <span class="logo-mark">
+          <!-- Logo symbol: gear + circuit -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 12h8" stroke="#4883ff" stroke-width="2" stroke-linecap="round"/>
+            <path d="M12 12h4" stroke="#ff4f9a" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="18" cy="12" r="2" fill="#ff4f9a"/>
+            <path d="M8 5v2M8 17v2M5 8h2M11 8h2M5 16h2M11 16h2" stroke="#6aa0ff" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="fw-bold">DZ<span class="text-gradient-brand">GITAL</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Basculer la navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Réalisations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Offres</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-sm btn-outline-light rounded-pill" href="#contact"><i class="bi bi-envelope-heart me-1"></i> Devis gratuit</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero pt-7 section-pad">
+    <div class="glow"></div>
+    <div class="shape-grid"></div>
+    <div class="container position-relative" style="z-index:1">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-7">
+          <div class="d-inline-flex align-items-center gap-2 mb-3">
+            <span class="badge rounded-pill badge-soft">Nouveau</span>
+            <span class="text-warning small">Audit gratuit en 24h</span>
+          </div>
+          <h1 class="display-5 fw-bold mb-3">Développez votre croissance avec <span class="text-gradient-brand">DZGITAL</span></h1>
+          <p class="lead text-opacity-75">Sites web rapides, branding mémorable, publicité performante et automatisations intelligentes. <span class="opacity-75">Your business, our priority.</span></p>
+          <div class="d-flex gap-3 flex-wrap mt-4">
+            <a href="#contact" class="btn btn-light rounded-pill px-4 py-2 shadow-soft"><i class="bi bi-rocket-takeoff me-1"></i> Demander un devis</a>
+            <a href="#services" class="btn btn-brand rounded-pill px-4 py-2"><i class="bi bi-lightning-charge me-1"></i> Nos services</a>
+          </div>
+          <div class="d-flex gap-4 mt-4 text-secondary">
+            <div><i class="bi bi-check2-circle text-success me-1"></i> Livraison rapide</div>
+            <div><i class="bi bi-check2-circle text-success me-1"></i> SEO ready</div>
+            <div><i class="bi bi-check2-circle text-success me-1"></i> Support humain</div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-5">
+          <div class="card rounded-4 shadow-soft p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <span class="logo-mark">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4 12h8" stroke="#4883ff" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M12 12h4" stroke="#ff4f9a" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="18" cy="12" r="2" fill="#ff4f9a"/>
+                </svg>
+              </span>
+              <div>
+                <div class="fw-semibold">Prêt à booster votre visibilité ?</div>
+                <div class="small text-secondary">Parlez-nous de votre projet</div>
+              </div>
+            </div>
+            <form class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="name">Nom</label>
+                  <input id="name" class="form-control" type="text" placeholder="Votre nom" required>
+                  <div class="invalid-feedback">Veuillez renseigner votre nom.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="email">Email</label>
+                  <input id="email" class="form-control" type="email" placeholder="vous@exemple.com" required>
+                  <div class="invalid-feedback">Email invalide.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Votre besoin</label>
+                  <textarea id="message" class="form-control" rows="3" placeholder="Parlez-nous brièvement de votre projet…" required></textarea>
+                  <div class="invalid-feedback">Dites-nous en un peu plus :)</div>
+                </div>
+                <div class="col-12 d-grid">
+                  <button class="btn btn-light rounded-pill py-2" type="submit"><i class="bi bi-send me-1"></i> Obtenir mon audit gratuit</button>
+                </div>
+                <div class="col-12 small text-secondary">En soumettant, vous acceptez notre <a class="link-light" href="#privacy">politique de confidentialité</a>.</div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="divider"></div>
+
+  <!-- SERVICES -->
+  <section id="services" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="badge rounded-pill bg-gradient-brand">Services</span>
+        <h2 class="mt-3">Ce que nous faisons le mieux</h2>
+        <p class="text-secondary">Des solutions complètes pour une croissance durable.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 rounded-4 p-4">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <i class="bi bi-window-sidebar fs-3 text-gradient-brand"></i>
+              <h3 class="h5 m-0">Sites web</h3>
+            </div>
+            <p class="text-secondary mb-3">Vitrines, e‑commerce, performance & SEO. Conçus pour convertir.</p>
+            <ul class="list-unstyled small m-0 text-secondary">
+              <li><i class="bi bi-check2 me-1 text-success"></i> Design responsive</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Core Web Vitals</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Maintenance</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 rounded-4 p-4">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <i class="bi bi-palette2 fs-3 text-gradient-brand"></i>
+              <h3 class="h5 m-0">Branding</h3>
+            </div>
+            <p class="text-secondary mb-3">Identité visuelle forte : logo, palettes, guidelines et kits sociaux.</p>
+            <ul class="list-unstyled small m-0 text-secondary">
+              <li><i class="bi bi-check2 me-1 text-success"></i> Logo vectoriel</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Kit Instagram</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Templates</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 rounded-4 p-4">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <i class="bi bi-bullseye fs-3 text-gradient-brand"></i>
+              <h3 class="h5 m-0">Ads & SEO</h3>
+            </div>
+            <p class="text-secondary mb-3">Campagnes méta/Google et stratégie contenu pour un trafic qualifié.</p>
+            <ul class="list-unstyled small m-0 text-secondary">
+              <li><i class="bi bi-check2 me-1 text-success"></i> Tracking & pixels</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Landing pages</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Reporting clair</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 rounded-4 p-4">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <i class="bi bi-gear-wide-connected fs-3 text-gradient-brand"></i>
+              <h3 class="h5 m-0">Automations</h3>
+            </div>
+            <p class="text-secondary mb-3">CRM, emails, bots et intégrations pour gagner du temps.</p>
+            <ul class="list-unstyled small m-0 text-secondary">
+              <li><i class="bi bi-check2 me-1 text-success"></i> CRM & pipelines</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Workflows no‑code</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Support IA</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÉALISATIONS / PORTFOLIO -->
+  <section id="work" class="section-pad pt-0">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="badge rounded-pill bg-gradient-brand">Portfolio</span>
+        <h2 class="mt-3">Études de cas</h2>
+        <p class="text-secondary">Un aperçu de missions menées avec impact.</p>
+      </div>
+      <div class="row g-4">
+        <!-- 3 case cards as placeholders -->
+        <div class="col-md-6 col-lg-4">
+          <article class="card rounded-4 overflow-hidden h-100">
+            <div class="ratio ratio-16x9 bg-gradient-brand"></div>
+            <div class="p-4">
+              <h3 class="h5">Refonte site — Café KZ</h3>
+              <p class="text-secondary small mb-3">+58% de réservations en 6 semaines grâce à un site rapide et un tunnel clair.</p>
+              <span class="badge badge-soft me-2">Next.js</span>
+              <span class="badge badge-soft me-2">SEO</span>
+              <span class="badge badge-soft">Analytics</span>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card rounded-4 overflow-hidden h-100">
+            <div class="ratio ratio-16x9 bg-gradient-brand"></div>
+            <div class="p-4">
+              <h3 class="h5">Branding — ZINAILS</h3>
+              <p class="text-secondary small mb-3">Identité, charte, templates. Lancement prêt pour septembre.</p>
+              <span class="badge badge-soft me-2">Logo</span>
+              <span class="badge badge-soft me-2">Guidelines</span>
+              <span class="badge badge-soft">Social Kit</span>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card rounded-4 overflow-hidden h-100">
+            <div class="ratio ratio-16x9 bg-gradient-brand"></div>
+            <div class="p-4">
+              <h3 class="h5">Lead Gen — Family Sphère</h3>
+              <p class="text-secondary small mb-3">Campagnes locales + landing pages : +37% de leads qualifiés.</p>
+              <span class="badge badge-soft me-2">Meta Ads</span>
+              <span class="badge badge-soft me-2">Landing</span>
+              <span class="badge badge-soft">CRM</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <h2>Qui sommes‑nous ?</h2>
+          <p class="text-secondary">Nous sommes une équipe agile qui conçoit des expériences utiles et performantes. Notre promesse est simple : <strong>livrer vite, bien, et mesurable</strong>.</p>
+          <ul class="list-unstyled text-secondary">
+            <li class="mb-2"><i class="bi bi-star-fill me-2 text-warning"></i> Transparence & pédagogie</li>
+            <li class="mb-2"><i class="bi bi-shield-check me-2 text-success"></i> Sécurité, conformité & RGPD</li>
+            <li class="mb-2"><i class="bi bi-rocket me-2 text-info"></i> Focus performance & ROI</li>
+          </ul>
+          <div class="d-flex gap-3">
+            <a href="#contact" class="btn btn-light rounded-pill">Nous contacter</a>
+            <a href="#faq" class="btn btn-brand rounded-pill">Questions fréquentes</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card rounded-4 p-4">
+            <div class="row g-4 text-center">
+              <div class="col-6">
+                <div class="display-6 fw-bold">50+</div>
+                <div class="text-secondary">projets livrés</div>
+              </div>
+              <div class="col-6">
+                <div class="display-6 fw-bold">4.9/5</div>
+                <div class="text-secondary">satisfaction moyenne</div>
+              </div>
+              <div class="col-6">
+                <div class="display-6 fw-bold"><i class="bi bi-lightning-charge"></i></div>
+                <div class="text-secondary">délais express</div>
+              </div>
+              <div class="col-6">
+                <div class="display-6 fw-bold">24/7</div>
+                <div class="text-secondary">support prioritaire</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING / OFFRES -->
+  <section id="pricing" class="section-pad pt-0">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="badge rounded-pill bg-gradient-brand">Offres</span>
+        <h2 class="mt-3">Des packs clairs</h2>
+        <p class="text-secondary">Des bases solides, des options quand vous en avez besoin.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card rounded-4 p-4 h-100">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <h3 class="h5 m-0">Starter</h3>
+              <span class="badge badge-soft">Idéal lancement</span>
+            </div>
+            <p class="text-secondary small">Site vitrine 1‑3 pages, design propre, prêt pour Google.</p>
+            <h4 class="display-6">299€</h4>
+            <ul class="list-unstyled small text-secondary mt-3">
+              <li><i class="bi bi-check2 me-1 text-success"></i> Page d’accueil + contact</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Responsive</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> SEO de base</li>
+            </ul>
+            <a href="#contact" class="btn btn-light w-100 rounded-pill">Choisir Starter</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card rounded-4 p-4 h-100 border border-2 border-light-subtle">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <h3 class="h5 m-0">Business</h3>
+              <span class="badge bg-gradient-brand">Populaire</span>
+            </div>
+            <p class="text-secondary small">Site 5‑8 pages + blog. Idéal pour croître et référencer.</p>
+            <h4 class="display-6">690€</h4>
+            <ul class="list-unstyled small text-secondary mt-3">
+              <li><i class="bi bi-check2 me-1 text-success"></i> Pages services</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Blog + sitemap</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Analytics & pixels</li>
+            </ul>
+            <a href="#contact" class="btn btn-light w-100 rounded-pill">Choisir Business</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card rounded-4 p-4 h-100">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <h3 class="h5 m-0">Performance</h3>
+              <span class="badge badge-soft">Sur‑mesure</span>
+            </div>
+            <p class="text-secondary small">Funnels, automations, A/B tests et optimisation conversions.</p>
+            <h4 class="display-6">Sur devis</h4>
+            <ul class="list-unstyled small text-secondary mt-3">
+              <li><i class="bi bi-check2 me-1 text-success"></i> Tests A/B</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> CRM & emails</li>
+              <li><i class="bi bi-check2 me-1 text-success"></i> Reporting mensuel</li>
+            </ul>
+            <a href="#contact" class="btn btn-light w-100 rounded-pill">Parler à un expert</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-5">
+          <h2>Questions fréquentes</h2>
+          <p class="text-secondary">Si vous ne trouvez pas votre réponse, contactez‑nous directement.</p>
+        </div>
+        <div class="col-lg-7">
+          <div class="accordion" id="faqAcc">
+            <div class="accordion-item bg-transparent border rounded-3 overflow-hidden mb-3">
+              <h3 class="accordion-header" id="q1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="false" aria-controls="a1">Combien de temps pour livrer un site ?</button>
+              </h3>
+              <div id="a1" class="accordion-collapse collapse" aria-labelledby="q1" data-bs-parent="#faqAcc">
+                <div class="accordion-body text-secondary">Un site vitrine simple peut être prêt en 5 à 10 jours ouvrés selon la disponibilité des contenus.</div>
+              </div>
+            </div>
+            <div class="accordion-item bg-transparent border rounded-3 overflow-hidden mb-3">
+              <h3 class="accordion-header" id="q2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false" aria-controls="a2">Proposez‑vous la rédaction des textes ?</button>
+              </h3>
+              <div id="a2" class="accordion-collapse collapse" aria-labelledby="q2" data-bs-parent="#faqAcc">
+                <div class="accordion-body text-secondary">Oui, nous pouvons produire les textes optimisés SEO et vous les faire valider avant intégration.</div>
+              </div>
+            </div>
+            <div class="accordion-item bg-transparent border rounded-3 overflow-hidden mb-3">
+              <h3 class="accordion-header" id="q3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3" aria-expanded="false" aria-controls="a3">Assurez‑vous la maintenance ?</button>
+              </h3>
+              <div id="a3" class="accordion-collapse collapse" aria-labelledby="q3" data-bs-parent="#faqAcc">
+                <div class="accordion-body text-secondary">Nous proposons des forfaits de maintenance et d’assistance mensuelle adaptés à votre site.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-pad pt-0">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <h2>Contact & devis</h2>
+          <p class="text-secondary">Dites‑nous en plus sur votre projet. Réponse sous 24h ouvrées.</p>
+          <form class="needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="cname">Nom</label>
+                <input id="cname" class="form-control" type="text" required>
+                <div class="invalid-feedback">Nom requis.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="cemail">Email</label>
+                <input id="cemail" class="form-control" type="email" required>
+                <div class="invalid-feedback">Email invalide.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="cservice">Service souhaité</label>
+                <select id="cservice" class="form-select" required>
+                  <option value="" selected disabled>Choisir…</option>
+                  <option>Site web</option>
+                  <option>Branding</option>
+                  <option>Ads & SEO</option>
+                  <option>Automations</option>
+                </select>
+                <div class="invalid-feedback">Sélectionnez un service.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="cmsg">Message</label>
+                <textarea id="cmsg" class="form-control" rows="4" required></textarea>
+                <div class="invalid-feedback">Message requis.</div>
+              </div>
+              <div class="col-12 d-grid d-sm-flex gap-3">
+                <button class="btn btn-light rounded-pill px-4" type="submit"><i class="bi bi-envelope-paper-heart me-1"></i> Envoyer</button>
+                <a class="btn btn-outline-light rounded-pill px-4" href="https://wa.me/213000000000" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i> Discuter sur WhatsApp</a>
+              </div>
+              <div class="form-text text-secondary">Nous ne partageons jamais vos données. RGPD friendly.</div>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div class="card rounded-4 p-0 overflow-hidden h-100">
+            <div class="ratio ratio-16x9">
+              <iframe title="Carte" src="https://www.openstreetmap.org/export/embed.html?bbox=2.33%2C48.85%2C2.35%2C48.86&layer=mapnik" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="h6">Nos infos</h3>
+              <ul class="list-unstyled small text-secondary mb-0">
+                <li><i class="bi bi-geo-alt me-2"></i> Algérie — RDV en visio partout</li>
+                <li><i class="bi bi-envelope-at me-2"></i> hello@dzgital.com</li>
+                <li><i class="bi bi-clock me-2"></i> Samedi–Jeudi : 10h–23h</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="section-pad pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="logo-mark">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 12h8" stroke="#4883ff" stroke-width="2" stroke-linecap="round"/>
+                <path d="M12 12h4" stroke="#ff4f9a" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="18" cy="12" r="2" fill="#ff4f9a"/>
+              </svg>
+            </span>
+            <span class="fw-bold">DZ<span class="text-gradient-brand">GITAL</span></span>
+          </div>
+          <p class="text-secondary">Your business, our priority.</p>
+          <div class="d-flex gap-3">
+            <a class="footer-link" href="#"><i class="bi bi-instagram"></i></a>
+            <a class="footer-link" href="#"><i class="bi bi-linkedin"></i></a>
+            <a class="footer-link" href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <h3 class="h6">Navigation</h3>
+          <ul class="list-unstyled text-secondary">
+            <li><a class="footer-link" href="#services">Services</a></li>
+            <li><a class="footer-link" href="#work">Réalisations</a></li>
+            <li><a class="footer-link" href="#pricing">Offres</a></li>
+            <li><a class="footer-link" href="#faq">FAQ</a></li>
+            <li><a class="footer-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-4" id="privacy">
+          <h3 class="h6">Légal</h3>
+          <ul class="list-unstyled text-secondary">
+            <li><a class="footer-link" href="#">Mentions légales</a></li>
+            <li><a class="footer-link" href="#">Politique de confidentialité</a></li>
+            <li><a class="footer-link" href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center text-secondary mt-4 small">© <span id="year"></span> DZGITAL — Tous droits réservés.</div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a class="btn btn-success rounded-circle whatsapp-fab" href="https://wa.me/213000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp fs-4"></i>
+  </a>
+
+  <!-- Cookie banner -->
+  <div id="cookieBanner" class="position-fixed bottom-0 start-50 translate-middle-x w-100" style="max-width:900px; z-index:1080; display:none">
+    <div class="m-3 p-3 rounded-4 shadow-soft" style="background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.15)">
+      <div class="d-flex flex-column flex-md-row align-items-md-center gap-3">
+        <div class="flex-fill">
+          <strong>Cookies</strong>
+          <div class="small text-secondary">Nous utilisons des cookies pour mesurer l’audience et améliorer votre expérience.</div>
+        </div>
+        <div class="d-flex gap-2">
+          <button class="btn btn-light btn-sm rounded-pill" id="acceptCookies">Accepter</button>
+          <button class="btn btn-outline-light btn-sm rounded-pill" id="declineCookies">Refuser</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="btn btn-light rounded-circle position-fixed" style="right:16px; bottom:84px; display:none" aria-label="Retour en haut">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script>
+    // Navbar blur on scroll
+    const nav = document.getElementById('mainNav');
+    const onScroll = () => {
+      if(window.scrollY > 10){ nav.classList.add('nav-scrolled'); } else { nav.classList.remove('nav-scrolled'); }
+      document.getElementById('backToTop').style.display = window.scrollY > 300 ? 'block' : 'none';
+    };
+    window.addEventListener('scroll', onScroll);
+    onScroll();
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const targetId = a.getAttribute('href').slice(1);
+        const el = document.getElementById(targetId);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+
+    // Bootstrap form validation
+    (()=>{
+      const forms = document.querySelectorAll('.needs-validation');
+      Array.from(forms).forEach(form=>{
+        form.addEventListener('submit', e=>{
+          if(!form.checkValidity()){
+            e.preventDefault(); e.stopPropagation();
+          } else {
+            e.preventDefault();
+            alert('Merci ! Votre message a bien été pris en compte.');
+            form.reset();
+          }
+          form.classList.add('was-validated');
+        });
+      })
+    })();
+
+    // Cookie consent
+    const cookieKey = 'dzgital_cookie_consent';
+    const banner = document.getElementById('cookieBanner');
+    const accepted = localStorage.getItem(cookieKey);
+    if(!accepted){ banner.style.display = 'block'; }
+    document.getElementById('acceptCookies').addEventListener('click', ()=>{ localStorage.setItem(cookieKey,'accepted'); banner.style.display='none'; });
+    document.getElementById('declineCookies').addEventListener('click', ()=>{ localStorage.setItem(cookieKey,'declined'); banner.style.display='none'; });
+
+    // Back to top
+    document.getElementById('backToTop').addEventListener('click', ()=> window.scrollTo({top:0, behavior:'smooth'}));
+  </script>
+</body>
+</html>
